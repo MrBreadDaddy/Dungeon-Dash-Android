@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+app/build/
+app/release/
+app/debug/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local
+local.properties
+
+# Temp
+*.zip
+gradle-8.5/
+
+# Keystore (keep secret!)
+*.jks
+*.keystore
